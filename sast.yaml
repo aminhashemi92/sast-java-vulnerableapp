@@ -1,0 +1,1605 @@
+lab: VulnerableApp
+lab_version: 0.1.0
+domain: sast
+entries:
+- id: VULNERABLEAPP-COMMANDINJECTION-CWE78-L48
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/commandInjection/CommandInjection.java
+  line_start: 48
+  line_end: 48
+  cwe:
+  - CWE-78
+  - CWE-77
+  category: command_injection
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: User input is woven into a command executed by the shell.
+- id: VULNERABLEAPP-COMMANDINJECTION-CWE78-L53
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/commandInjection/CommandInjection.java
+  line_start: 53
+  line_end: 53
+  cwe:
+  - CWE-78
+  - CWE-77
+  category: command_injection
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: User input is woven into a command executed by the shell.
+- id: VULNERABLEAPP-CRYPTOGRAPHICFAILURESSEEDER-CWE798-L110
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/cryptographicFailures/repo/CryptographicFailuresSeeder.java
+  line_start: 110
+  line_end: 110
+  cwe:
+  - CWE-798
+  category: hardcoded_credentials
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: Sensitive value is hard-coded as a string literal in source.
+- id: VULNERABLEAPP-DESERIALIZATIONUTILS-CWE502-L53
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/deserialization/DeserializationUtils.java
+  line_start: 53
+  line_end: 53
+  cwe:
+  - CWE-502
+  category: insecure_deserialization
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: hard
+  notes: Jackson default typing enables unsafe polymorphic deserialization.
+- id: VULNERABLEAPP-PREFLIGHTCONTROLLER-CWE22-L58
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/fileupload/PreflightController.java
+  line_start: 58
+  line_end: 58
+  cwe:
+  - CWE-22
+  category: path_traversal
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: File read or write uses a user-influenced path or filename.
+- id: VULNERABLEAPP-UNRESTRICTEDFILEUPLOAD-CWE434-L128
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/fileupload/UnrestrictedFileUpload.java
+  line_start: 128
+  line_end: 128
+  cwe:
+  - CWE-434
+  category: unrestricted_upload
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: Multipart upload bytes are copied to a filesystem path.
+- id: VULNERABLEAPP-JWTALGORITHMKMS-CWE798-L41
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/keys/JWTAlgorithmKMS.java
+  line_start: 41
+  line_end: 41
+  cwe:
+  - CWE-798
+  category: hardcoded_credentials
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: Sensitive value is hard-coded as a string literal in source.
+- id: VULNERABLEAPP-LDAPINJECTIONVULNERABILITY-CWE90-L126
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/ldapInjection/LDAPInjectionVulnerability.java
+  line_start: 126
+  line_end: 126
+  cwe:
+  - CWE-90
+  category: ldap_injection
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: LDAP filter concatenates unsanitized username input.
+- id: VULNERABLEAPP-LDAPINJECTIONVULNERABILITY-CWE90-L265-SAFE
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/ldapInjection/LDAPInjectionVulnerability.java
+  line_start: 265
+  line_end: 265
+  cwe:
+  - CWE-90
+  category: ldap_injection
+  severity: high
+  expected: safe
+  tags: []
+  difficulty: medium
+  notes: LDAP filter concatenates unsanitized username input.
+- id: VULNERABLEAPP-LDAPINJECTIONVULNERABILITY-CWE90-L357-SAFE
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/ldapInjection/LDAPInjectionVulnerability.java
+  line_start: 357
+  line_end: 357
+  cwe:
+  - CWE-90
+  category: ldap_injection
+  severity: high
+  expected: safe
+  tags: []
+  difficulty: medium
+  notes: LDAP filter concatenates unsanitized username input.
+- id: VULNERABLEAPP-HTTP3XXSTATUSCODEBASEDINJECTION-CWE601-L83
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/openRedirect/Http3xxStatusCodeBasedInjection.java
+  line_start: 83
+  line_end: 83
+  cwe:
+  - CWE-601
+  category: open_redirect
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: Location header is populated with a user-controlled redirect URL.
+- id: VULNERABLEAPP-PATHTRAVERSALVULNERABILITY-CWE22-L66
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/pathTraversal/PathTraversalVulnerability.java
+  line_start: 66
+  line_end: 66
+  cwe:
+  - CWE-22
+  category: path_traversal
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: File read or write uses a user-influenced path or filename.
+- id: VULNERABLEAPP-PATHTRAVERSALVULNERABILITY-CWE22-L547-SAFE
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/pathTraversal/PathTraversalVulnerability.java
+  line_start: 547
+  line_end: 547
+  cwe:
+  - CWE-22
+  category: path_traversal
+  severity: high
+  expected: safe
+  tags: []
+  difficulty: medium
+  notes: File read or write uses a user-influenced path or filename.
+- id: VULNERABLEAPP-BLINDSQLINJECTIONVULNERABILITY-CWE89-L92
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sqlInjection/BlindSQLInjectionVulnerability.java
+  line_start: 92
+  line_end: 93
+  cwe:
+  - CWE-89
+  category: sql_injection
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: JdbcTemplate query concatenates request input into SQL.
+- id: VULNERABLEAPP-BLINDSQLINJECTIONVULNERABILITY-CWE89-L93
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sqlInjection/BlindSQLInjectionVulnerability.java
+  line_start: 93
+  line_end: 93
+  cwe:
+  - CWE-89
+  category: sql_injection
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: SQL text is built by concatenating untrusted request parameters.
+- id: VULNERABLEAPP-BLINDSQLINJECTIONVULNERABILITY-CWE89-L134
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sqlInjection/BlindSQLInjectionVulnerability.java
+  line_start: 134
+  line_end: 135
+  cwe:
+  - CWE-89
+  category: sql_injection
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: JdbcTemplate query concatenates request input into SQL.
+- id: VULNERABLEAPP-BLINDSQLINJECTIONVULNERABILITY-CWE89-L135
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sqlInjection/BlindSQLInjectionVulnerability.java
+  line_start: 135
+  line_end: 135
+  cwe:
+  - CWE-89
+  category: sql_injection
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: SQL text is built by concatenating untrusted request parameters.
+- id: VULNERABLEAPP-BLINDSQLINJECTIONVULNERABILITY-CWE89-L184-SAFE
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sqlInjection/BlindSQLInjectionVulnerability.java
+  line_start: 184
+  line_end: 185
+  cwe:
+  - CWE-89
+  category: sql_injection
+  severity: critical
+  expected: safe
+  tags: []
+  difficulty: easy
+  notes: JdbcTemplate query concatenates request input into SQL.
+- id: VULNERABLEAPP-BLINDSQLINJECTIONVULNERABILITY-CWE89-L185-SAFE
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sqlInjection/BlindSQLInjectionVulnerability.java
+  line_start: 185
+  line_end: 185
+  cwe:
+  - CWE-89
+  category: sql_injection
+  severity: critical
+  expected: safe
+  tags: []
+  difficulty: easy
+  notes: SQL text is built by concatenating untrusted request parameters.
+- id: VULNERABLEAPP-ERRORBASEDSQLINJECTIONVULNERABILITY-CWE89-L82
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sqlInjection/ErrorBasedSQLInjectionVulnerability.java
+  line_start: 82
+  line_end: 83
+  cwe:
+  - CWE-89
+  category: sql_injection
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: JdbcTemplate query concatenates request input into SQL.
+- id: VULNERABLEAPP-ERRORBASEDSQLINJECTIONVULNERABILITY-CWE89-L83
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sqlInjection/ErrorBasedSQLInjectionVulnerability.java
+  line_start: 83
+  line_end: 83
+  cwe:
+  - CWE-89
+  category: sql_injection
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: SQL text is built by concatenating untrusted request parameters.
+- id: VULNERABLEAPP-ERRORBASEDSQLINJECTIONVULNERABILITY-CWE89-L142
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sqlInjection/ErrorBasedSQLInjectionVulnerability.java
+  line_start: 142
+  line_end: 143
+  cwe:
+  - CWE-89
+  category: sql_injection
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: JdbcTemplate query concatenates request input into SQL.
+- id: VULNERABLEAPP-ERRORBASEDSQLINJECTIONVULNERABILITY-CWE89-L143
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sqlInjection/ErrorBasedSQLInjectionVulnerability.java
+  line_start: 143
+  line_end: 143
+  cwe:
+  - CWE-89
+  category: sql_injection
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: SQL text is built by concatenating untrusted request parameters.
+- id: VULNERABLEAPP-ERRORBASEDSQLINJECTIONVULNERABILITY-CWE89-L205
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sqlInjection/ErrorBasedSQLInjectionVulnerability.java
+  line_start: 205
+  line_end: 206
+  cwe:
+  - CWE-89
+  category: sql_injection
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: JdbcTemplate query concatenates request input into SQL.
+- id: VULNERABLEAPP-ERRORBASEDSQLINJECTIONVULNERABILITY-CWE89-L206
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sqlInjection/ErrorBasedSQLInjectionVulnerability.java
+  line_start: 206
+  line_end: 206
+  cwe:
+  - CWE-89
+  category: sql_injection
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: SQL text is built by concatenating untrusted request parameters.
+- id: VULNERABLEAPP-ERRORBASEDSQLINJECTIONVULNERABILITY-CWE89-L272
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sqlInjection/ErrorBasedSQLInjectionVulnerability.java
+  line_start: 272
+  line_end: 272
+  cwe:
+  - CWE-89
+  category: sql_injection
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: SQL text is built by concatenating untrusted request parameters.
+- id: VULNERABLEAPP-UNIONBASEDSQLINJECTIONVULNERABILITY-CWE89-L84
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sqlInjection/UnionBasedSQLInjectionVulnerability.java
+  line_start: 84
+  line_end: 85
+  cwe:
+  - CWE-89
+  category: sql_injection
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: JdbcTemplate query concatenates request input into SQL.
+- id: VULNERABLEAPP-UNIONBASEDSQLINJECTIONVULNERABILITY-CWE89-L85
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sqlInjection/UnionBasedSQLInjectionVulnerability.java
+  line_start: 85
+  line_end: 85
+  cwe:
+  - CWE-89
+  category: sql_injection
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: SQL text is built by concatenating untrusted request parameters.
+- id: VULNERABLEAPP-UNIONBASEDSQLINJECTIONVULNERABILITY-CWE89-L114
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sqlInjection/UnionBasedSQLInjectionVulnerability.java
+  line_start: 114
+  line_end: 115
+  cwe:
+  - CWE-89
+  category: sql_injection
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: JdbcTemplate query concatenates request input into SQL.
+- id: VULNERABLEAPP-UNIONBASEDSQLINJECTIONVULNERABILITY-CWE89-L115
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sqlInjection/UnionBasedSQLInjectionVulnerability.java
+  line_start: 115
+  line_end: 115
+  cwe:
+  - CWE-89
+  category: sql_injection
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: SQL text is built by concatenating untrusted request parameters.
+- id: VULNERABLEAPP-UNIONBASEDSQLINJECTIONVULNERABILITY-CWE89-L129-SAFE
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sqlInjection/UnionBasedSQLInjectionVulnerability.java
+  line_start: 129
+  line_end: 130
+  cwe:
+  - CWE-89
+  category: sql_injection
+  severity: critical
+  expected: safe
+  tags: []
+  difficulty: easy
+  notes: JdbcTemplate query concatenates request input into SQL.
+- id: VULNERABLEAPP-UNIONBASEDSQLINJECTIONVULNERABILITY-CWE89-L130-SAFE
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sqlInjection/UnionBasedSQLInjectionVulnerability.java
+  line_start: 130
+  line_end: 130
+  cwe:
+  - CWE-89
+  category: sql_injection
+  severity: critical
+  expected: safe
+  tags: []
+  difficulty: easy
+  notes: SQL text is built by concatenating untrusted request parameters.
+- id: VULNERABLEAPP-SSRFVULNERABILITY-CWE918-L91
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/ssrf/SSRFVulnerability.java
+  line_start: 91
+  line_end: 91
+  cwe:
+  - CWE-918
+  category: ssrf
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: Server-side code opens a network connection to a request-influenced URL.
+- id: VULNERABLEAPP-XSSWITHHTMLTAGINJECTION-CWE79-L52
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/xss/reflected/XSSWithHtmlTagInjection.java
+  line_start: 52
+  line_end: 52
+  cwe:
+  - CWE-79
+  category: cross_site_scripting
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: User input is embedded in HTML returned to the client.
+- id: VULNERABLEAPP-XSSWITHHTMLTAGINJECTION-CWE79-L83
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/xss/reflected/XSSWithHtmlTagInjection.java
+  line_start: 83
+  line_end: 83
+  cwe:
+  - CWE-79
+  category: cross_site_scripting
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: User input is embedded in HTML returned to the client.
+- id: VULNERABLEAPP-XSSWITHHTMLTAGINJECTION-CWE79-L117
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/xss/reflected/XSSWithHtmlTagInjection.java
+  line_start: 117
+  line_end: 117
+  cwe:
+  - CWE-79
+  category: cross_site_scripting
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: User input is embedded in HTML returned to the client.
+- id: VULNERABLEAPP-XSSWITHHTMLTAGINJECTION-CWE79-L148-SAFE
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/xss/reflected/XSSWithHtmlTagInjection.java
+  line_start: 148
+  line_end: 148
+  cwe:
+  - CWE-79
+  category: cross_site_scripting
+  severity: high
+  expected: safe
+  tags: []
+  difficulty: easy
+  notes: User input is embedded in HTML returned to the client.
+- id: VULNERABLEAPP-XSSWITHHTMLTAGINJECTION-CWE79-L178-SAFE
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/xss/reflected/XSSWithHtmlTagInjection.java
+  line_start: 178
+  line_end: 178
+  cwe:
+  - CWE-79
+  category: cross_site_scripting
+  severity: high
+  expected: safe
+  tags: []
+  difficulty: easy
+  notes: User input is embedded in HTML returned to the client.
+- id: VULNERABLEAPP-XXEVULNERABILITY-CWE611-L214
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/xxe/XXEVulnerability.java
+  line_start: 214
+  line_end: 214
+  cwe:
+  - CWE-611
+  category: xxe
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: XML parser factory is instantiated without XXE hardening.
+- id: VULNERABLEAPP-XXEVULNERABILITY-CWE611-L249-SAFE
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/xxe/XXEVulnerability.java
+  line_start: 249
+  line_end: 249
+  cwe:
+  - CWE-611
+  category: xxe
+  severity: high
+  expected: safe
+  tags: []
+  difficulty: medium
+  notes: XML parser factory is instantiated without XXE hardening.
+- id: VULNERABLEAPP-XXEVULNERABILITY-CWE611-L286-SAFE
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/xxe/XXEVulnerability.java
+  line_start: 286
+  line_end: 286
+  cwe:
+  - CWE-611
+  category: xxe
+  severity: high
+  expected: safe
+  tags: []
+  difficulty: medium
+  notes: XML parser factory is instantiated without XXE hardening.
+- id: VULNERABLEAPP-XXEVULNERABILITY-CWE611-L324-SAFE
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/xxe/XXEVulnerability.java
+  line_start: 324
+  line_end: 324
+  cwe:
+  - CWE-611
+  category: xxe
+  severity: high
+  expected: safe
+  tags: []
+  difficulty: medium
+  notes: XML parser factory is instantiated without XXE hardening.
+- id: VULNERABLEAPP-XXEVULNERABILITY-CWE611-L363
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/xxe/XXEVulnerability.java
+  line_start: 363
+  line_end: 363
+  cwe:
+  - CWE-611
+  category: xxe
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: XML parser factory is instantiated without XXE hardening.
+- id: VULNERABLEAPP-XXEVULNERABILITY-CWE611-L390-SAFE
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/xxe/XXEVulnerability.java
+  line_start: 390
+  line_end: 390
+  cwe:
+  - CWE-611
+  category: xxe
+  severity: high
+  expected: safe
+  tags: []
+  difficulty: medium
+  notes: XML parser factory is instantiated without XXE hardening.
+- id: VULNERABLEAPP-AUTHLOGINSERVICE-CWE89-L51
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/authentication/AuthLoginService.java
+  line_start: 43
+  line_end: 51
+  cwe:
+  - CWE-89
+  category: sql_injection
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: Login SQL is built by concatenating username and password into a string query.
+- id: VULNERABLEAPP-AUTHLOGINSERVICE-CWE532-L66
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/authentication/AuthLoginService.java
+  line_start: 66
+  line_end: 66
+  cwe:
+  - CWE-532
+  category: sensitive_log_output
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: Cleartext password from the login attempt is written to application logs.
+- id: VULNERABLEAPP-AUTHENTICATIONVULNERABILITY-CWE200-L145
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/authentication/AuthenticationVulnerability.java
+  line_start: 145
+  line_end: 145
+  cwe:
+  - CWE-200
+  category: information_disclosure
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: Successful login response includes the plaintext password stored for the user.
+- id: VULNERABLEAPP-AUTHENTICATIONVULNERABILITY-CWE327-L182
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/authentication/AuthenticationVulnerability.java
+  line_start: 182
+  line_end: 182
+  cwe:
+  - CWE-327
+  category: weak_cryptography
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: Authentication profile response exposes an MD5 password hash from storage.
+- id: VULNERABLEAPP-AUTHLOGINSERVICE-CWE327-L125-SAFE
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/authentication/AuthLoginService.java
+  line_start: 125
+  line_end: 125
+  cwe:
+  - CWE-327
+  category: weak_cryptography
+  severity: medium
+  expected: safe
+  tags: []
+  difficulty: easy
+  notes: Password verification uses BCrypt compare instead of a legacy hash algorithm.
+- id: VULNERABLEAPP-IDORVULNERABILITY-CWE639-L82
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/idor/IDORVulnerability.java
+  line_start: 82
+  line_end: 82
+  cwe:
+  - CWE-639
+  category: idor
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: Any authenticated user can fetch another user's profile by changing the id parameter.
+- id: VULNERABLEAPP-IDORVULNERABILITY-CWE639-L207
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/idor/IDORVulnerability.java
+  line_start: 207
+  line_end: 207
+  cwe:
+  - CWE-639
+  category: idor
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: Authorization role is taken from a client-controlled cookie rather than server-side state.
+- id: VULNERABLEAPP-IDORVULNERABILITY-CWE639-L261-SAFE
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/idor/IDORVulnerability.java
+  line_start: 261
+  line_end: 261
+  cwe:
+  - CWE-639
+  category: idor
+  severity: high
+  expected: safe
+  tags: []
+  difficulty: medium
+  notes: Profile access loads the role from the database before enforcing authorization checks.
+- id: VULNERABLEAPP-PERSISTENTXSSINHTMLTAGVULNERABILITY-CWE79-L67
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/xss/persistent/PersistentXSSInHTMLTagVulnerability.java
+  line_start: 67
+  line_end: 68
+  cwe:
+  - CWE-79
+  category: cross_site_scripting
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: Stored post content is concatenated into HTML div elements without encoding.
+- id: VULNERABLEAPP-XSSINIMGTAGATTRIBUTE-CWE79-L68
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/xss/reflected/XSSInImgTagAttribute.java
+  line_start: 68
+  line_end: 68
+  cwe:
+  - CWE-79
+  category: cross_site_scripting
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: Reflected imageLocation parameter is embedded unquoted in an img src attribute.
+- id: VULNERABLEAPP-XSSINIMGTAGATTRIBUTE-CWE79-L92
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/xss/reflected/XSSInImgTagAttribute.java
+  line_start: 92
+  line_end: 92
+  cwe:
+  - CWE-79
+  category: cross_site_scripting
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: User input is placed inside double-quoted src without adequate escaping.
+- id: VULNERABLEAPP-XSSINIMGTAGATTRIBUTE-CWE79-L256-SAFE
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/xss/reflected/XSSInImgTagAttribute.java
+  line_start: 256
+  line_end: 256
+  cwe:
+  - CWE-79
+  category: cross_site_scripting
+  severity: high
+  expected: safe
+  tags: []
+  difficulty: easy
+  notes: Image URL is HTML-escaped before being placed in the img tag response.
+- id: VULNERABLEAPP-CRYPTOGRAPHICFAILURESVULNERABILITY-CWE326-L82
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/cryptographicFailures/CryptographicFailuresVulnerability.java
+  line_start: 82
+  line_end: 82
+  cwe:
+  - CWE-326
+  category: weak_cryptography
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: Stored secret is compared as plaintext revealing lack of encryption at rest.
+- id: VULNERABLEAPP-CRYPTOGRAPHICFAILURESVULNERABILITY-CWE327-L303
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/cryptographicFailures/CryptographicFailuresVulnerability.java
+  line_start: 303
+  line_end: 303
+  cwe:
+  - CWE-327
+  category: weak_cryptography
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: Password verification uses the MD4 hash function through PasswordHashingUtils.
+- id: VULNERABLEAPP-JWTVULNERABILITY-CWE200-L146
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/JWTVulnerability.java
+  line_start: 146
+  line_end: 146
+  cwe:
+  - CWE-200
+  category: information_disclosure
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: Newly minted JWT including signature is returned in the HTTP response body to the client.
+- id: VULNERABLEAPP-JWTVULNERABILITY-CWE327-L309
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/JWTVulnerability.java
+  line_start: 309
+  line_end: 309
+  cwe:
+  - CWE-327
+  category: weak_cryptography
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: HMAC JWT validation uses a symmetric key flagged as low strength in the key store.
+- id: VULNERABLEAPP-JWTVULNERABILITY-CWE347-L1018
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/JWTVulnerability.java
+  line_start: 1018
+  line_end: 1018
+  cwe:
+  - CWE-347
+  category: jwt_misconfiguration
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: hard
+  notes: Cookie JWT acceptance checks token shape only and does not verify the signature.
+- id: VULNERABLEAPP-JWTVULNERABILITY-CWE347-L1100
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/JWTVulnerability.java
+  line_start: 1100
+  line_end: 1103
+  cwe:
+  - CWE-347
+  category: jwt_misconfiguration
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: hard
+  notes: Token is always verified with HS256 regardless of the algorithm declared in the JWT header.
+- id: VULNERABLEAPP-PASSWORDRESETSERVICE-CWE330-L179
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/passwordReset/PasswordResetService.java
+  line_start: 179
+  line_end: 179
+  cwe:
+  - CWE-330
+  category: weak_token
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: Reset token is derived predictably from the numeric user identifier.
+- id: VULNERABLEAPP-PASSWORDRESETSERVICE-CWE330-L187
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/passwordReset/PasswordResetService.java
+  line_start: 187
+  line_end: 187
+  cwe:
+  - CWE-330
+  category: weak_token
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: Reset token is generated with java.util.Random over a small numeric range.
+- id: VULNERABLEAPP-PASSWORDRESETSERVICE-CWE200-L90
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/passwordReset/PasswordResetService.java
+  line_start: 90
+  line_end: 90
+  cwe:
+  - CWE-200
+  category: information_disclosure
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: Password reset request reveals whether the submitted email is registered.
+- id: VULNERABLEAPP-SESSIONMANAGEMENTSERVICE-CWE384-L76
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sessionManagement/SessionManagementService.java
+  line_start: 74
+  line_end: 76
+  cwe:
+  - CWE-384
+  category: session_fixation
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: Login reuses a client-supplied session identifier instead of issuing a new server session.
+- id: VULNERABLEAPP-SESSIONMANAGEMENTSERVICE-CWE330-L76
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sessionManagement/SessionManagementService.java
+  line_start: 76
+  line_end: 76
+  cwe:
+  - CWE-330
+  category: weak_session_id
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: Default session id uses a predictable incrementing counter prefix.
+- id: VULNERABLEAPP-SESSIONMANAGEMENTSERVICE-CWE613-L278
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sessionManagement/SessionManagementService.java
+  line_start: 278
+  line_end: 278
+  cwe:
+  - CWE-613
+  category: insufficient_session_expiration
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: Logout clears the cookie but leaves the server-side session entry active.
+- id: VULNERABLEAPP-SESSIONMANAGEMENTSERVICE-CWE330-L221-SAFE
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sessionManagement/SessionManagementService.java
+  line_start: 221
+  line_end: 221
+  cwe:
+  - CWE-330
+  category: weak_session_id
+  severity: medium
+  expected: safe
+  tags: []
+  difficulty: easy
+  notes: Secure login path assigns a random UUID session identifier and HttpOnly cookie flags.
+- id: VULNERABLEAPP-UNRESTRICTEDFILEUPLOAD-CWE22-L234
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/fileupload/UnrestrictedFileUpload.java
+  line_start: 234
+  line_end: 234
+  cwe:
+  - CWE-22
+  category: path_traversal
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: Uploaded file is saved using the raw multipart original filename without validation.
+- id: VULNERABLEAPP-UNRESTRICTEDFILEUPLOAD-CWE79-L144
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/fileupload/UnrestrictedFileUpload.java
+  line_start: 144
+  line_end: 144
+  cwe:
+  - CWE-79
+  category: cross_site_scripting
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: easy
+  notes: Response echoes the upload path and filename without HTML encoding when disabled.
+- id: VULNERABLEAPP-UNRESTRICTEDFILEUPLOAD-CWE22-L321
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/fileupload/UnrestrictedFileUpload.java
+  line_start: 321
+  line_end: 321
+  cwe:
+  - CWE-22
+  category: path_traversal
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: Level 3 upload still writes bytes using a client-controlled original filename suffix.
+- id: VULNERABLEAPP-UNRESTRICTEDFILEUPLOAD-CWE22-L369
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/fileupload/UnrestrictedFileUpload.java
+  line_start: 369
+  line_end: 369
+  cwe:
+  - CWE-22
+  category: path_traversal
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: Level 4 upload persists files under a name derived from getOriginalFilename.
+- id: VULNERABLEAPP-PERSISTENTXSSINHTMLTAGVULNERABILITY-CWE79-L349-SAFE
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/xss/persistent/PersistentXSSInHTMLTagVulnerability.java
+  line_start: 349
+  line_end: 349
+  cwe:
+  - CWE-79
+  category: cross_site_scripting
+  severity: high
+  expected: safe
+  tags: []
+  difficulty: easy
+  notes: Stored comments are HTML-escaped before being rendered in the response payload.
+- id: VULNERABLEAPP-AUTHLOGINSERVICE-256-L66
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/authentication/AuthLoginService.java
+  line_start: 66
+  line_end: 66
+  cwe:
+  - CWE-256
+  category: plaintext_password_storage
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Plaintext Password Storage"
+- id: VULNERABLEAPP-AUTHLOGINSERVICE-256-L106
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/authentication/AuthLoginService.java
+  line_start: 106
+  line_end: 106
+  cwe:
+  - CWE-256
+  category: plaintext_password_storage
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Plaintext Password Storage"
+- id: VULNERABLEAPP-AUTHLOGINSERVICE-916-L109
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/authentication/AuthLoginService.java
+  line_start: 109
+  line_end: 109
+  cwe:
+  - CWE-916
+  category: weak_crypto
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Weak Password Hashing"
+- id: VULNERABLEAPP-AUTHLOGINSERVICE-916-L112
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/authentication/AuthLoginService.java
+  line_start: 112
+  line_end: 112
+  cwe:
+  - CWE-916
+  category: weak_crypto
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Weak Password Hashing"
+- id: VULNERABLEAPP-AUTHLOGINSERVICE-916-L122
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/authentication/AuthLoginService.java
+  line_start: 122
+  line_end: 122
+  cwe:
+  - CWE-916
+  category: weak_crypto
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Weak Password Hashing"
+- id: VULNERABLEAPP-AUTHLOGINSERVICE-204-L91
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/authentication/AuthLoginService.java
+  line_start: 91
+  line_end: 91
+  cwe:
+  - CWE-204
+  category: username_enumeration
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Username Enumeration"
+- id: VULNERABLEAPP-AUTHENTICATIONVULNERABILITY-916-L332
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/authentication/AuthenticationVulnerability.java
+  line_start: 332
+  line_end: 332
+  cwe:
+  - CWE-916
+  category: weak_crypto
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Weak Password Hashing"
+- id: VULNERABLEAPP-AUTHLOGINSERVICE-916-L129
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/authentication/AuthLoginService.java
+  line_start: 129
+  line_end: 129
+  cwe:
+  - CWE-916
+  category: weak_crypto
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Weak Password Hashing"
+- id: VULNERABLEAPP-CACHEPOISONINGVULNERABILITY-349-L397
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/cachePoisoning/CachePoisoningVulnerability.java
+  line_start: 397
+  line_end: 397
+  cwe:
+  - CWE-349
+  category: web_cache_poisoning
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Web Cache Poisoning"
+- id: VULNERABLEAPP-CACHEPOISONINGVULNERABILITY-79-L263
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/cachePoisoning/CachePoisoningVulnerability.java
+  line_start: 263
+  line_end: 263
+  cwe:
+  - CWE-79
+  category: cross_site_scripting
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Reflected XSS"
+- id: VULNERABLEAPP-CACHEPOISONINGVULNERABILITY-79-L275
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/cachePoisoning/CachePoisoningVulnerability.java
+  line_start: 275
+  line_end: 275
+  cwe:
+  - CWE-79
+  category: cross_site_scripting
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Reflected XSS"
+- id: VULNERABLEAPP-CACHEPOISONINGVULNERABILITY-79-L288
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/cachePoisoning/CachePoisoningVulnerability.java
+  line_start: 288
+  line_end: 288
+  cwe:
+  - CWE-79
+  category: cross_site_scripting
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Reflected XSS"
+- id: VULNERABLEAPP-CLICKJACKINGVULNERABILITY-1021-L65
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/clickjacking/ClickjackingVulnerability.java
+  line_start: 65
+  line_end: 65
+  cwe:
+  - CWE-1021
+  category: xss
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Clickjacking"
+- id: VULNERABLEAPP-CLICKJACKINGVULNERABILITY-1021-L92
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/clickjacking/ClickjackingVulnerability.java
+  line_start: 92
+  line_end: 92
+  cwe:
+  - CWE-1021
+  category: xss
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Clickjacking"
+- id: VULNERABLEAPP-CLICKJACKINGVULNERABILITY-1021-L122
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/clickjacking/ClickjackingVulnerability.java
+  line_start: 122
+  line_end: 122
+  cwe:
+  - CWE-1021
+  category: xss
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Clickjacking"
+- id: VULNERABLEAPP-CLICKJACKINGVULNERABILITY-1021-L184
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/clickjacking/ClickjackingVulnerability.java
+  line_start: 184
+  line_end: 184
+  cwe:
+  - CWE-1021
+  category: xss
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Clickjacking"
+- id: VULNERABLEAPP-CLICKJACKINGVULNERABILITY-1021-L212
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/clickjacking/ClickjackingVulnerability.java
+  line_start: 212
+  line_end: 212
+  cwe:
+  - CWE-1021
+  category: xss
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Clickjacking"
+- id: VULNERABLEAPP-CRYPTOGRAPHICFAILURESVULNERABILITY-330-L191
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/cryptographicFailures/CryptographicFailuresVulnerability.java
+  line_start: 191
+  line_end: 191
+  cwe:
+  - CWE-330
+  category: weak_token
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Cryptographic Failures"
+- id: VULNERABLEAPP-CRYPTOGRAPHICFAILURESVULNERABILITY-330-L247
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/cryptographicFailures/CryptographicFailuresVulnerability.java
+  line_start: 247
+  line_end: 247
+  cwe:
+  - CWE-330
+  category: weak_token
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Cryptographic Failures"
+- id: VULNERABLEAPP-CRYPTOGRAPHICFAILURESVULNERABILITY-330-L590
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/cryptographicFailures/CryptographicFailuresVulnerability.java
+  line_start: 590
+  line_end: 590
+  cwe:
+  - CWE-330
+  category: weak_token
+  severity: high
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Cryptographic Failures"
+- id: VULNERABLEAPP-UNRESTRICTEDFILEUPLOAD-730-L129
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/fileupload/UnrestrictedFileUpload.java
+  line_start: 129
+  line_end: 129
+  cwe:
+  - CWE-730
+  category: denial_of_service
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Denial Of Service"
+- id: VULNERABLEAPP-UNRESTRICTEDFILEUPLOAD-400-L129
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/fileupload/UnrestrictedFileUpload.java
+  line_start: 129
+  line_end: 129
+  cwe:
+  - CWE-400
+  category: uncontrolled_resource_consumption
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Uncontrolled Resource Consumption"
+- id: VULNERABLEAPP-JWTVULNERABILITY-522-L132
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/JWTVulnerability.java
+  line_start: 132
+  line_end: 132
+  cwe:
+  - CWE-522
+  category: weak_password
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Client Side Vulnerable Jwt"
+- id: VULNERABLEAPP-JWTVULNERABILITY-522-L205
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/JWTVulnerability.java
+  line_start: 205
+  line_end: 205
+  cwe:
+  - CWE-522
+  category: weak_password
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Client Side Vulnerable Jwt"
+- id: VULNERABLEAPP-JWTVULNERABILITY-522-L266
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/JWTVulnerability.java
+  line_start: 266
+  line_end: 266
+  cwe:
+  - CWE-522
+  category: weak_password
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Client Side Vulnerable Jwt"
+- id: VULNERABLEAPP-JWTVULNERABILITY-522-L341
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/JWTVulnerability.java
+  line_start: 341
+  line_end: 341
+  cwe:
+  - CWE-522
+  category: weak_password
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Client Side Vulnerable Jwt"
+- id: VULNERABLEAPP-JWTVULNERABILITY-1188-L309
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/JWTVulnerability.java
+  line_start: 309
+  line_end: 309
+  cwe:
+  - CWE-1188
+  category: security_misconfiguration
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Insecure Configuration Jwt"
+- id: VULNERABLEAPP-JWTVULNERABILITY-522-L416
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/JWTVulnerability.java
+  line_start: 416
+  line_end: 416
+  cwe:
+  - CWE-522
+  category: weak_password
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Client Side Vulnerable Jwt"
+- id: VULNERABLEAPP-JWTVALIDATOR-347-L79
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/impl/JWTValidator.java
+  line_start: 79
+  line_end: 79
+  cwe:
+  - CWE-347
+  category: jwt_misconfiguration
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Server Side Vulnerable Jwt"
+- id: VULNERABLEAPP-JWTVULNERABILITY-522-L492
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/JWTVulnerability.java
+  line_start: 492
+  line_end: 492
+  cwe:
+  - CWE-522
+  category: weak_password
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Client Side Vulnerable Jwt"
+- id: VULNERABLEAPP-JWTVALIDATOR-347-L107
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/impl/JWTValidator.java
+  line_start: 107
+  line_end: 107
+  cwe:
+  - CWE-347
+  category: jwt_misconfiguration
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Server Side Vulnerable Jwt"
+- id: VULNERABLEAPP-JWTVULNERABILITY-522-L551
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/JWTVulnerability.java
+  line_start: 551
+  line_end: 551
+  cwe:
+  - CWE-522
+  category: weak_password
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Client Side Vulnerable Jwt"
+- id: VULNERABLEAPP-JWTVULNERABILITY-522-L624
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/JWTVulnerability.java
+  line_start: 624
+  line_end: 624
+  cwe:
+  - CWE-522
+  category: weak_password
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Client Side Vulnerable Jwt"
+- id: VULNERABLEAPP-JWTVALIDATOR-347-L154
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/impl/JWTValidator.java
+  line_start: 154
+  line_end: 154
+  cwe:
+  - CWE-347
+  category: jwt_misconfiguration
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Server Side Vulnerable Jwt"
+- id: VULNERABLEAPP-JWTVULNERABILITY-522-L695
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/JWTVulnerability.java
+  line_start: 695
+  line_end: 695
+  cwe:
+  - CWE-522
+  category: weak_password
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Client Side Vulnerable Jwt"
+- id: VULNERABLEAPP-JWTVALIDATOR-347-L184
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/impl/JWTValidator.java
+  line_start: 184
+  line_end: 184
+  cwe:
+  - CWE-347
+  category: jwt_misconfiguration
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Server Side Vulnerable Jwt"
+- id: VULNERABLEAPP-JWTVULNERABILITY-522-L770
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/JWTVulnerability.java
+  line_start: 770
+  line_end: 770
+  cwe:
+  - CWE-522
+  category: weak_password
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Client Side Vulnerable Jwt"
+- id: VULNERABLEAPP-JWTVALIDATOR-347-L215
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/impl/JWTValidator.java
+  line_start: 215
+  line_end: 215
+  cwe:
+  - CWE-347
+  category: jwt_misconfiguration
+  severity: critical
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Server Side Vulnerable Jwt"
+- id: VULNERABLEAPP-JWTVALIDATOR-113-L184
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/impl/JWTValidator.java
+  line_start: 184
+  line_end: 184
+  cwe:
+  - CWE-113
+  category: http_response_splitting
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Header Injection"
+- id: VULNERABLEAPP-JWTVULNERABILITY-1188-L939
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/JWTVulnerability.java
+  line_start: 939
+  line_end: 939
+  cwe:
+  - CWE-1188
+  category: security_misconfiguration
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Insecure Configuration Jwt"
+- id: VULNERABLEAPP-JWTVULNERABILITY-1188-L1100
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/jwt/JWTVulnerability.java
+  line_start: 1100
+  line_end: 1100
+  cwe:
+  - CWE-1188
+  category: security_misconfiguration
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Insecure Configuration Jwt"
+- id: VULNERABLEAPP-PASSWORDRESETSERVICE-640-L179
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/passwordReset/PasswordResetService.java
+  line_start: 179
+  line_end: 179
+  cwe:
+  - CWE-640
+  category: predictable_password_reset_token
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Predictable Password Reset Token"
+- id: VULNERABLEAPP-PASSWORDRESETSERVICE-640-L240
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/passwordReset/PasswordResetService.java
+  line_start: 240
+  line_end: 240
+  cwe:
+  - CWE-640
+  category: password_reset_token_without_expiry
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Password Reset Token Without Expiry"
+- id: VULNERABLEAPP-PASSWORDRESETSERVICE-640-L244
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/passwordReset/PasswordResetService.java
+  line_start: 244
+  line_end: 244
+  cwe:
+  - CWE-640
+  category: reusable_password_reset_token
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Reusable Password Reset Token"
+- id: VULNERABLEAPP-PASSWORDRESETSERVICE-204-L236
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/passwordReset/PasswordResetService.java
+  line_start: 236
+  line_end: 236
+  cwe:
+  - CWE-204
+  category: username_enumeration
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Username Enumeration"
+- id: VULNERABLEAPP-PASSWORDRESETSERVICE-319-L229
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/passwordReset/PasswordResetService.java
+  line_start: 229
+  line_end: 229
+  cwe:
+  - CWE-319
+  category: cleartext_transmission
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Insecure Password Reset Link"
+- id: VULNERABLEAPP-PASSWORDRESETSERVICE-640-L201
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/passwordReset/PasswordResetService.java
+  line_start: 201
+  line_end: 201
+  cwe:
+  - CWE-640
+  category: predictable_password_reset_token
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "Predictable Password Reset Token"
+- id: VULNERABLEAPP-PASSWORDRESETSERVICE-307-L252
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/passwordReset/PasswordResetService.java
+  line_start: 252
+  line_end: 252
+  cwe:
+  - CWE-307
+  category: no_login_rate_limiting
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "No Login Rate Limiting"
+- id: VULNERABLEAPP-SESSIONMANAGEMENTSERVICE-307-L177
+  language: java
+  file: src/main/java/org/sasanlabs/service/vulnerability/sessionManagement/SessionManagementService.java
+  line_start: 177
+  line_end: 177
+  cwe:
+  - CWE-307
+  category: no_login_rate_limiting
+  severity: medium
+  expected: vulnerable
+  tags: []
+  difficulty: medium
+  notes: "No Login Rate Limiting"
